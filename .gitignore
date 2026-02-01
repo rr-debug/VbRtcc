@@ -20,3 +20,6 @@ _del/
 [Rr]elease/
 [Dd]ebug/
 .vs/
+
+# TCC source repository (clone separately if needed)
+tcc/
